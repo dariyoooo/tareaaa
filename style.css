@@ -1,0 +1,171 @@
+:root {
+    --bg: #0f172a;
+    --bg-sec: #1e293b;
+    --primary: #3b82f6;
+    --text: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LIMITAR ANCHO */
+section, header, footer {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* LOADER */
+#loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* CURSOR */
+#cursor {
+    width: 15px;
+    height: 15px;
+    background: var(--primary);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    max-width: 1100px;
+    z-index: 10;
+}
+
+header.scrolled {
+    background: rgba(0,0,0,0.8);
+}
+
+/* NAV */
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+/* BOTONES */
+.btn-main {
+    background: var(--primary);
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    transform: scale(1.1);
+}
+
+/* BLOQUES */
+.bloque {
+    padding: 80px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.6s;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--bg-sec);
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+/* MODAL */
+#modal {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#cerrarModal {
+    cursor: pointer;
+    float: right;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+/* ANIMACIÓN */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* LIGHT MODE */
+.light {
+    --bg: white;
+    --bg-sec: #ddd;
+    --text: black;
+}

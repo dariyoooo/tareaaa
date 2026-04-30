@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovación Tecnológica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">Cargando...</div>
+<div id="cursor"></div>
+
+<header id="header">
+    <h1 class="logo">INNOVACIÓN TECH</h1>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#ia">IA</a>
+        <a href="#robots">Robótica</a>
+        <a href="#futuro">Futuro</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button id="modoBtn">🌙</button>
+</header>
+
+<section id="inicio" class="hero">
+    <h2 class="reveal">El futuro ya comenzó</h2>
+    <p class="reveal">Tecnología que está cambiando el mundo</p>
+    <button class="btn-main" onclick="irA('ia')">Explorar</button>
+</section>
+
+<section id="ia" class="bloque reveal">
+    <h2>Inteligencia Artificial</h2>
+    <div class="cards">
+        <div class="card" onclick="mostrarInfo('Machine Learning')">Machine Learning</div>
+        <div class="card" onclick="mostrarInfo('Deep Learning')">Deep Learning</div>
+        <div class="card" onclick="mostrarInfo('Chatbots')">Chatbots</div>
+    </div>
+</section>
+
+<section id="robots" class="bloque reveal">
+    <h2>Robótica</h2>
+    <div class="cards">
+        <div class="card" onclick="mostrarInfo('Robótica Industrial')">Industrial</div>
+        <div class="card" onclick="mostrarInfo('Robótica Doméstica')">Doméstica</div>
+        <div class="card" onclick="mostrarInfo('Robótica Médica')">Médica</div>
+    </div>
+</section>
+
+<section id="futuro" class="bloque reveal">
+    <h2>El futuro</h2>
+    <p>IA + humanos = nueva era.</p>
+</section>
+
+<section id="contacto" class="bloque reveal">
+    <h2>Contacto</h2>
+
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="correo" placeholder="Correo" required>
+        <textarea id="mensaje" placeholder="Mensaje"></textarea>
+        <button type="submit" class="btn-main">Enviar</button>
+        <p id="estadoForm"></p>
+    </form>
+</section>
+
+<!-- MODAL -->
+<div id="modal">
+    <div class="modal-content">
+        <span id="cerrarModal">&times;</span>
+        <p id="modalTexto"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
